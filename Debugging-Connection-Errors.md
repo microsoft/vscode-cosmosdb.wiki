@@ -6,9 +6,12 @@ Try the following:
 ```
 "C:\Program Files\Azure Cosmos DB Emulator\Microsoft.Azure.Cosmos.Emulator.exe" /EnableMongoDbEndpoint
 ```
+
 3) Make sure the `cosmosDB.emulator.mongoPort` setting in vscode matches the port used by the emulator. By default this is 10255.
 
 For more information, see https://docs.microsoft.com/en-us/azure/cosmos-db/local-emulator.
+
+> Note: if you encounter an error saying the mongo shell version is not supported. You may be able to specify the version of your mongo shell in the emulator command line argument. You can refer to [CosmosDB emulator windows arguments](https://learn.microsoft.com/azure/cosmos-db/emulator-windows-arguments) to find out all the supported mongo shell versions.
 
 # Connecting to local Mongo DB server
 
