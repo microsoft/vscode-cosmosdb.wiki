@@ -19,3 +19,7 @@ Make sure Mongo DB has been installed as a service or else has been started manu
 ```
 c:\Program Files\MongoDB\Server\4.2\bin\mongod.exe
 ```
+
+# Note to Page Maintainers  
+
+This document and its URL are referenced in the Azure Databases extension and should remain available. The contents of this page should not change in a way that alters its intended purpose, as it is suggested to users encountering emulator connectivity issues.  
